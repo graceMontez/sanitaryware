@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | GRACETECH SANITARY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <span class="logo-main">GraceTech</span>
+            <span class="logo-sub">Sanitary Ware</span>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">Shop</a></li>
+            <li><a href="index.html">Our Story</a></li>
+            <li><a href="#contact-form">Contact</a></li>
+            <li><a href="#" class="develop-link">Develop</a></li>
+            <li><a href="https://wa.me/233540450592" class="nav-whatsapp-btn" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><button id="openAdminLoginBtn" class="admin-login-toggle" type="button" hidden>Admin Login</button></li>
+            <li><button id="adminLogoutBtn" class="admin-logout-toggle" type="button">Log Out</button></li>
+        </ul>
+    </nav>
+
+    <section class="admin-login-section" id="adminLoginSection">
+        <div class="admin-login-card">
+            <h1>Admin Login</h1>
+            <p>Sign in with your admin account to manage product uploads.</p>
+            <form id="adminLoginForm" class="admin-login-form">
+                <input id="adminEmail" type="email" class="upload-input" placeholder="Admin email" required>
+                <input id="adminPassword" type="password" class="upload-input" placeholder="Password" required>
+                <button class="btn" type="submit">Log In</button>
+                <button id="closeAdminLoginBtn" class="btn btn-cancel" type="button">Close</button>
+            </form>
+            <p id="adminLoginMessage" class="admin-login-message"></p>
+        </div>
+    </section>
+
+    <section class="product-detail" id="adminContent">
+        <div class="product-container">
+            <h1 class="products-heading">Our Products</h1>
+
+            <!-- Kitchen Ware Section -->
+            <div class="category-section" id="kitchen-ware">
+                <h2 class="category-title">🔧 Kitchen Ware</h2>
+                <p class="category-subtitle">Kitchen sinks and fixtures</p>
+                <div class="section-upload-controls">
+                    <button class="btn btn-yellow section-upload-btn" type="button" data-target-form="kitchenUploadForm">Add Picture</button>
+                    <form class="section-upload-form hidden" id="kitchenUploadForm" data-target-grid="kitchenGrid">
+                        <input type="file" accept="image/*" class="upload-input" required>
+                        <input type="text" class="upload-input" placeholder="Product title" required>
+                        <textarea class="upload-input" rows="3" placeholder="Product details" required></textarea>
+                        <div class="upload-actions">
+                            <button class="btn" type="submit">Save</button>
+                            <button class="btn btn-cancel" type="button" data-target-form="kitchenUploadForm">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="products-upload-grid" id="kitchenGrid">
+                    <p class="empty-state">No products yet. Upload pictures to add items.</p>
+                </div>
+            </div>
+
+            <!-- Washroom Ware Section -->
+            <div class="category-section" id="washroom-ware">
+                <h2 class="category-title">🛁 Washroom Ware</h2>
+                <p class="category-subtitle">Bathtubs, basins, and fixtures</p>
+                <div class="section-upload-controls">
+                    <button class="btn btn-yellow section-upload-btn" type="button" data-target-form="washroomUploadForm">Add Picture</button>
+                    <form class="section-upload-form hidden" id="washroomUploadForm" data-target-grid="washroomorGrid">
+                        <input type="file" accept="image/*" class="upload-input" required>
+                        <input type="text" class="upload-input" placeholder="Product title" required>
+                        <textarea class="upload-input" rows="3" placeholder="Product details" required></textarea>
+                        <div class="upload-actions">
+                            <button class="btn" type="submit">Save</button>
+                            <button class="btn btn-cancel" type="button" data-target-form="washroomUploadForm">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="products-upload-grid" id="washroomorGrid">
+                    <p class="empty-state">No products yet. Upload pictures to add items.</p>
+                </div>
+            </div>
+
+            <!-- Tiles Section -->
+            <div class="category-section" id="tiles">
+                <h2 class="category-title">🧱 Tiles</h2>
+                <p class="category-subtitle">Flooring and wall tiles</p>
+                <div class="section-upload-controls">
+                    <button class="btn btn-yellow section-upload-btn" type="button" data-target-form="tilesUploadForm">Add Picture</button>
+                    <form class="section-upload-form hidden" id="tilesUploadForm" data-target-grid="tilesGrid">
+                        <input type="file" accept="image/*" class="upload-input" required>
+                        <input type="text" class="upload-input" placeholder="Product title" required>
+                        <textarea class="upload-input" rows="3" placeholder="Product details" required></textarea>
+                        <div class="upload-actions">
+                            <button class="btn" type="submit">Save</button>
+                            <button class="btn btn-cancel" type="button" data-target-form="tilesUploadForm">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="products-upload-grid" id="tilesGrid">
+                    <p class="empty-state">No products yet. Upload pictures to add items.</p>
+                </div>
+            </div>
+
+            <!-- Others Section -->
+            <div class="category-section" id="others">
+                <h2 class="category-title">⭐ Others</h2>
+                <p class="category-subtitle">Accessories and more</p>
+                <div class="section-upload-controls">
+                    <button class="btn btn-yellow section-upload-btn" type="button" data-target-form="othersUploadForm">Add Picture</button>
+                    <form class="section-upload-form hidden" id="othersUploadForm" data-target-grid="othersGrid">
+                        <input type="file" accept="image/*" class="upload-input" required>
+                        <input type="text" class="upload-input" placeholder="Product title" required>
+                        <textarea class="upload-input" rows="3" placeholder="Product details" required></textarea>
+                        <div class="upload-actions">
+                            <button class="btn" type="submit">Save</button>
+                            <button class="btn btn-cancel" type="button" data-target-form="othersUploadForm">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="products-upload-grid" id="othersGrid">
+                    <p class="empty-state">No products yet. Upload pictures to add items.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form-section" id="contact-form">
+        <div class="contact-form-container">
+            <h2>Contact Us</h2>
+            <p>Send us a message and our team will respond shortly.</p>
+            <form class="contact-form" action="#" method="post">
+                <input type="text" name="name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+                <button class="btn" type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="contact-section">
+        <div class="contact-content">
+            <div class="address-block">
+                <h3>Our Location</h3>
+                <p>Email: gracetech@gmail.com<br>
+                UCC, Cape Coast</p>
+            </div>
+
+            <a href="https://wa.me/233540450592" class="whatsapp-btn" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004c-1.025 0-2.031.313-2.87.893l-.207.124-2.14-.561.571 2.08-.134.213a4.888 4.888 0 00-.748 2.652c0 2.7 2.201 4.9 4.9 4.9 1.308 0 2.531-.505 3.455-1.417.924-.913 1.422-2.126 1.422-3.455 0-2.7-2.201-4.9-4.9-4.9m3.8-9.023C10.912 2 6.927 3.957 4.76 7.161S.296 15.926 3.5 18.092s8.872 4.464 12.075 1.26S23.704 10.074 20.5 7.909C17.297 5.744 13.087 2.028 9.879 2.028"/>
+                </svg>
+                Message on WhatsApp
+            </a>
+        </div>
+    </footer>
+
+    <div class="developer-mode-widget hidden">
+        <button id="developerModeBtn" class="developer-mode-btn" type="button">Developer Mode</button>
+        <div id="developerModeOptions" class="developer-mode-options hidden">
+            <button id="developerModeYes" class="developer-option-btn" type="button">Yes</button>
+            <button id="developerModeNo" class="developer-option-btn" type="button">No</button>
+        </div>
+    </div>
+
+    <a href="https://wa.me/233540450592" class="floating-whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        WhatsApp
+    </a>
+
+    <script src="developer-mode.js"></script>
+    <script src="contact-whatsapp.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin-login-toggle.js"></script>
+    <script src="display-products.js"></script>
+    <script src="product-upload.js"></script>
+</body>
+</html>
